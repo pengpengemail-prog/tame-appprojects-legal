@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "6773626149",
+      "en": {
+        "title": "Estimate hotel returns",
+        "detail": "Model room rate, occupancy, and projected payback."
+      },
+      "zh": {
+        "title": "测算酒店投资回报",
+        "detail": "调整房价和入住率，查看预计回本期。"
+      },
+      "zhHant": {
+        "title": "試算酒店投資回報",
+        "detail": "調整房價和入住率，查看預計回本期。"
+      }
+    },
+    {
+      "id": "6773622993",
+      "en": {
+        "title": "Plan opening costs",
+        "detail": "Estimate setup, equipment, and pre-opening costs."
+      },
+      "zh": {
+        "title": "准备开业预算",
+        "detail": "测算筹建、设备和开业前开支。"
+      },
+      "zhHant": {
+        "title": "準備開業預算",
+        "detail": "試算籌建、設備和開業前開支。"
+      }
+    },
+    {
+      "id": "6773606625",
+      "en": {
+        "title": "Build an operating budget",
+        "detail": "Project monthly revenue, costs, and profit."
+      },
+      "zh": {
+        "title": "制定年度经营预算",
+        "detail": "按月测算收入、成本和利润。"
+      },
+      "zhHant": {
+        "title": "制定年度營運預算",
+        "detail": "按月試算收入、成本和利潤。"
+      }
+    },
+    {
+      "id": "6763577419",
+      "en": {
+        "title": "Review hotel performance",
+        "detail": "Compare operating results with your investment assumptions."
+      },
+      "zh": {
+        "title": "诊断酒店经营",
+        "detail": "对照投资假设和实际经营表现。"
+      },
+      "zhHant": {
+        "title": "診斷酒店營運",
+        "detail": "對照投資假設和實際營運表現。"
+      }
+    },
+    {
+      "id": "6838601514",
+      "en": {
+        "title": "Price a group booking",
+        "detail": "Work out a quote for a group room booking."
+      },
+      "zh": {
+        "title": "核算团房报价",
+        "detail": "用团体订单场景核算报价。"
+      },
+      "zhHant": {
+        "title": "核算團體住房報價",
+        "detail": "按團體訂單情境核算報價。"
+      }
+    }
+  ]
+}
